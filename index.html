@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>定位展示知识点视图</title>
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+
+        
+        .knowledge-container {
+            position: relative;
+            width: 800px;
+            height: 500px;
+            margin: 20px auto;
+            
+            background: url("bg.jpg") center/cover no-repeat;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        
+        .center-logo {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+            width: 280px;
+            height: 160px;
+            
+            background: url("html5-css3.png") center/contain no-repeat;
+        }
+
+       
+        .knowledge-card {
+            position: absolute;
+            width: 220px;
+            padding: 15px;
+            background: rgba(200, 200, 200, 0.9);
+            border-radius: 6px;
+            z-index: 5;
+        }
+
+       
+        .knowledge-card h4 {
+            margin-bottom: 10px;
+            color: #333;
+            font-size: 14px;
+            border-bottom: 1px solid #999;
+            padding-bottom: 5px;
+        }
+
+        
+        .knowledge-card ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            font-size: 12px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        
+        .card-html {
+            top: 30px;
+            left: 30px;
+        }
+
+        
+        .card-css {
+            bottom: 30px;
+            left: 30px;
+        }
+
+        
+        .card-js {
+            bottom: 30px;
+            right: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="knowledge-container">
+        
+        <div class="center-logo"></div>
+
+        
+        <div class="knowledge-card card-html">
+            <h4>HTML基础和HTML5</h4>
+            <ul>
+                <li>HTML标签与属性</li>
+                <li>HTML5多媒体（视频和音频）</li>
+                <li>HTML5图像标签（画布和SVG）</li>
+                <li>HTML5地理位置</li>
+                <li>HTML5表单</li>
+            </ul>
+        </div>
+
+       
+        <div class="knowledge-card card-css">
+            <h4>CSS基础和CSS3</h4>
+            <ul>
+                <li>CSS选择器</li>
+                <li>CSS样式表</li>
+                <li>CSS盒模型与定位</li>
+                <li>CSS的过渡与动画</li>
+                <li>CSS3的边框效果</li>
+            </ul>
+        </div>
+
+        
+        <div class="knowledge-card card-js">
+            <h4>JavaScript</h4>
+            <ul>
+                <li>数据类型</li>
+                <li>运算符</li>
+                <li>基础语法</li>
+                <li>BOM对象</li>
+                <li>DOM对象</li>
+                <li>JS特效</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
